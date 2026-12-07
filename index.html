@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+        "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js",
+        "gsap/ScrollTrigger": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js"
+      }
+    }
+  </script>
+  <script type="module" src="js/script.js"></script>
+  <title>BMW M4 Competition xDrive (2024) — 3D-лендинг огляд</title>
+</head>
+<body>
+  <canvas class="scene" aria-hidden="true"></canvas>
+
+  <header class="header">
+    <div class="header__inner container">
+      <a href="#hero" class="header__logo">M4 · Concept</a>
+      <nav class="header__nav" aria-label="Навігація сторінкою">
+        <a href="#design" class="header__link">Дизайн</a>
+        <a href="#wheels" class="header__link">Колеса</a>
+        <a href="#interior" class="header__link">Салон</a>
+        <a href="#specs" class="header__link">Характеристики</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero__inner container">
+        <div class="hero__content section__content">
+          <p class="hero__label">Концепт-проєкт · 3D · 2024</p>
+          <h1 class="hero__title">BMW M4 Competition</h1>
+          <p class="hero__text">Оновлене спортивне купе, яке можна оглянути з усіх боків. Гортайте сторінку — і камера об'їде машину.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="design section" id="design">
+      <div class="design__inner container">
+        <div class="design__content section__content">
+          <h2 class="section__title">Силует, що ріже повітря</h2>
+          <p class="section__text">Нові світлодіодні фари з денними вогнями у формі стріли, а ззаду — ліхтарі з лазерною технологією. Широкий і низький силует, де кожна лінія працює на швидкість і охолодження.</p>
+
+          <ul class="design__stats">
+            <li class="design__stat">
+              <p class="design__stat-value">530 к.с.</p>
+              <p class="design__stat-label">Потужність</p>
+            </li>
+            <li class="design__stat">
+              <p class="design__stat-value">3,5 с</p>
+              <p class="design__stat-label">0–100 км/год</p>
+            </li>
+            <li class="design__stat">
+              <p class="design__stat-value">650 Нм</p>
+              <p class="design__stat-label">Крутний момент</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wheels section" id="wheels">
+      <div class="wheels__inner container">
+        <div class="wheels__content section__content section__content--panel">
+          <h2 class="section__title">Ближче до деталей</h2>
+          <p class="section__text">Наведіть на точку, щоб дізнатися більше.</p>
+        </div>
+
+        <div class="wheels__hotspots">
+          <div class="hotspot hotspot--rim">
+            <button class="hotspot__button" type="button" aria-label="Диски"></button>
+            <div class="hotspot__card">
+              <p class="hotspot__label">Диски</p>
+              <p class="hotspot__title">19″ спереду, 20″ ззаду</p>
+              <p class="hotspot__text">Ковані легкосплавні диски M нового дизайну з подвійними спицями.</p>
+            </div>
+          </div>
+
+          <div class="hotspot hotspot--tire">
+            <button class="hotspot__button" type="button" aria-label="Привід"></button>
+            <div class="hotspot__card">
+              <p class="hotspot__label">Привід</p>
+              <p class="hotspot__title">4WD · 4WD Sport · 2WD</p>
+              <p class="hotspot__text">Повний привід M xDrive з акцентом на задню вісь. Режим 2WD вмикається лише з вимкненою системою DSC.</p>
+            </div>
+          </div>
+
+          <div class="hotspot hotspot--brake">
+            <button class="hotspot__button" type="button" aria-label="Гальма"></button>
+            <div class="hotspot__card">
+              <p class="hotspot__label">Гальма</p>
+              <p class="hotspot__title">M Compound</p>
+              <p class="hotspot__text">Стандартні гальма M Compound, а за доплату — карбон-керамічні M Carbon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="interior section" id="interior">
+      <div class="interior__inner container">
+        <div class="interior__content section__content section__content--panel">
+          <h2 class="section__title">Відчиняємо двері</h2>
+          <p class="section__text">Прокрутіть далі, і двері відчиняться. Усередині — нове кермо M зі зрізаним низом і червоною міткою на 12 годині, вигнутий дисплей BMW Curved Display (12,3″ і 14,9″) та спортивні сидіння M з підігрівом.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="specs section" id="specs">
+      <div class="specs__inner container">
+        <div class="specs__content section__content">
+          <h2 class="section__title">Характеристики</h2>
+
+          <dl class="specs__list">
+            <div class="specs__item">
+              <dt class="specs__term">Двигун</dt>
+              <dd class="specs__value">3,0 л, рядна «шістка», дві турбіни</dd>
+            </div>
+            <div class="specs__item">
+              <dt class="specs__term">Коробка передач</dt>
+              <dd class="specs__value">8-ступенева M Steptronic</dd>
+            </div>
+            <div class="specs__item">
+              <dt class="specs__term">Привід</dt>
+              <dd class="specs__value">Повний M xDrive</dd>
+            </div>
+            <div class="specs__item">
+              <dt class="specs__term">Макс. швидкість</dt>
+              <dd class="specs__value">250 км/год (обмежена)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <p class="footer__text">3D-модель «<a class="footer__link" href="https://sketchfab.com/3d-models/bmw-m4-red-eyes-d736f41b4123453bae4df68b7b349087" target="_blank" rel="noopener">BMW M4 Red Eyes</a>» використана у власному навчальному проєкті. Автор: <a class="footer__link" href="https://sketchfab.com/VTDAT23" target="_blank" rel="noopener">VTDAT23</a> (Sketchfab). Ліцензія: <a class="footer__link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>
+      <p class="footer__text">Власний проєкт, створений для портфоліо. Не пов'язаний з BMW AG.</p>
+      <p class="footer__text footer__text--accent">Розробка: Федорова Дарина · Макет: Федорова Дарина</p>
+    </div>
+  </footer>
+</body>
+</html>
