@@ -29,17 +29,6 @@
 - **Ракурси як дані.** Положення камери для кожної секції зберігаються в масиві. Анімація будується з нього циклом, тож новий ракурс — це новий рядок у масиві, а не новий код.
 - **Мітки на 3D-об'єкті.** Кожна мітка має 3D-точку на колесі. У кожному кадрі `Vector3.project(camera)` перетворює її на координати екрана, і HTML-кнопка стає точно над потрібною деталлю.
 
-
-## Структура
-
-```
-bmw-maket/
-├── index.html
-├── css/style.css
-├── js/script.js
-└── assets/        — 3D-модель (.glb)
-```
-
 ## 3D-модель
 
 «[BMW M4 Red Eyes](https://sketchfab.com/3d-models/bmw-m4-red-eyes-d736f41b4123453bae4df68b7b349087)», автор [VTDAT23](https://sketchfab.com/VTDAT23) (Sketchfab). Ліцензія: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
